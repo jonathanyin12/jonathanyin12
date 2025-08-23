@@ -1,6 +1,6 @@
 # Jonathan Yin
 
-:wave: Hey there! I'm Jonathan. I'm broadly interested in AI, software, and research.
+:wave: Hey there! I'm Jonathan. I'm broadly interested in AI, startups, and research.
 
 Previously, I worked on a YC-backed startup for 2 years and studied computer science and statistics at Yale.
 
