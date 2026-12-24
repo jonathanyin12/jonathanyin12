@@ -1,8 +1,8 @@
 # Jonathan Yin
 
-:wave: Hey there! I'm Jonathan. I'm broadly interested in AI, startups, and research.
+:wave: Hey there! I'm Jonathan. I'm currently building synthetic data systems at Fleet.
 
-Previously, I worked on a YC-backed startup for 2 years and studied computer science and statistics at Yale.
+Previously, I led agent development for a Fortune 100 enterprise at Sierra, co-founded a YC-backed startup, and studied CS and statistics at Yale.
 
 <h4 align="left">Now playing:</h4>
 
