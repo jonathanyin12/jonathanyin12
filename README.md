@@ -2,7 +2,7 @@
 
 :wave: Hey there! I'm Jonathan. I'm currently building synthetic data systems at Fleet.
 
-Previously, I led agent development for a Fortune 100 enterprise at Sierra, co-founded a YC-backed startup, and studied CS and statistics at Yale.
+Previously, I built agents for enterprises at Sierra, co-founded a YC-backed startup, and studied CS and statistics at Yale.
 
 <h4 align="left">Now playing:</h4>
 
